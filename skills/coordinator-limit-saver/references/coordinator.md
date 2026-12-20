@@ -9,11 +9,11 @@ Read `coord/now.md`, then the project plan (the file the profile names), then on
 Tell the user in a few lines: the last step and its state, the steps in progress, the next step and what it will do, anything waiting on the user.
 
 ### 2. Before any new step: limits and disk
-- Usage: weekly ≥ 90% means no new step (lean mode); ≥ 80% means no ultracode or workflows.
-- Disk: check free space (`df -h` on the volume that holds the worktrees). A worktree can be large (dependencies, build output, test databases); write its typical size in the profile. If free space is below what a new worktree needs plus a margin, tell the user, with the disk report of duty 10, and wait for them to free space.
+- Usage: weekly ≥ 90% means no new step (lean mode); ≥ 80% means no large parallel runs.
+- Disk: check the free space on the disk that holds the worktrees. A worktree can be large (dependencies, build output, test databases); write its typical size in the profile. If free space is below what a new worktree needs plus a margin, tell the user, with the disk report of duty 10, and wait for them to free space.
 
 ### 3. Announce the step
-Use `templates/announcement.md`: what the step does, files it will touch, what it does NOT include, what the user will test, effort level, and the estimated cost when a workflow or ultracode is needed.
+Use `templates/announcement.md`: what the step does, files it will touch, what it does NOT include, what the user will test, effort level, and the estimated cost when a large parallel run is needed.
 Then wait for the start word. Record the user's reply verbatim in `log.md`.
 
 ### 4. Research (optional)
@@ -62,19 +62,19 @@ Background jobs inside sessions die with the app. List every linked session, che
 
 ## Compacting the coordinator
 
-After every relay, read your context usage. Above **70%**: update `now.md` first, then ask the user to type `/compact` (an agent cannot run it; the app's own automatic compact comes much later).
+After every relay, read your context usage. Above **70%**: update `now.md` first, then ask the user to compact the conversation (only the user can; the app's own automatic compact comes much later).
 Alternative, on the user's word: start a fresh coordinator chat from `now.md`.
 
 ## Effort for step sessions
 
 - Recommend **high** by default.
-- Recommend **xhigh** for: security, permissions or data separation; migrations that cannot be rolled back; money; or after a review round found a serious bug.
+- Recommend **xhigh** for: security, who may see or change what, or keeping data apart; migrations that cannot be rolled back; money; or after a review round found a serious bug.
 - Never recommend **max** unless the user asks for it.
 - Recommend **medium** for documentation-only steps.
 
-Write the effort in the step announcement; the user picks it for the session. Do not change any setting yourself.
+Write the effort in the step announcement; the user picks it for the session.
 
-## Ultracode and workflows
+## Large parallel runs
 
 Only when needed: a large change across many files, a security review, failures nobody can locate.
 Write the need in the step announcement with a cost estimate as a share of the weekly limit; it starts only with the start word. Never when weekly usage is above 80%.
@@ -85,4 +85,4 @@ Write the need in the step announcement with a cost estimate as a share of the w
 - Start, merge, push, deploy or publish on anyone's word but the user's.
 - Paraphrase the user where the words matter.
 - Keep state only in the chat.
-- Delete, archive or clean up anything, install anything, or change settings, hooks or configuration on the user's machine. It reports and suggests; the user decides and acts.
+- Delete, archive or clean up anything, add anything, or change how the user's machine is set up. It reports and suggests; the user decides and acts.

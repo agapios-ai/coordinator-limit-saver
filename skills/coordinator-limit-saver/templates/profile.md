@@ -18,18 +18,18 @@
 ## Plan and logs
 - Plan: <path and section of the step table>
 - Decisions: <path>, <numbered without gaps | not numbered | none>
-- Scratch root: <.claude/scratch/>
+- Scratch root: <.limit-saver/scratch/>
 - Fallback notes folder: <absolute path outside the repo, for sandboxed step sessions>
 
 ## Commands
 - Full tests: <command> (<duration>; background, output to file)
 - Quick checks: <command> (<when it is enough>)
 - Generators: <command> (<when to run>)
-- Never by an agent: <deploys, releases, production secrets, ...>
+- Always left to the user: <production deploys, releases, anything private or account-related, ...>
 
 ## Rules
 - The user decides: <list>
-- The agent decides alone and records: <names, code layout, internal screens>
+- Claude decides alone and records: <names, code layout, internal screens>
 - <server quiet hours, shared resources, other rules>
 
 ## Housekeeping

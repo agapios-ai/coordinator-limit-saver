@@ -29,7 +29,7 @@ Coordinator session: <id, or "the user, by copy and paste" in plain mode>. Start
 
 ## 6. Safety rules
 - No push, merge, deploy or publish without the user's word, relayed verbatim.
-- <project-specific: secrets, production, releases, quiet hours>
+- <project-specific: production, releases, anything private, quiet hours>
 - One test suite at a time on this machine.
 
 ## 7. When you finish

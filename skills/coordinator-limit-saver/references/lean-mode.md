@@ -9,9 +9,9 @@ Lean mode stretches what is left of the weekly limit until it resets.
 The coordinator states lean mode explicitly, with the current percentage and the reset time, in every message it sends to a step session and at the top of every handoff written while it lasts.
 
 ## Step session
-- No new helper agents.
+- No new parallel helpers.
 - No polling or repeated checks; wait for completion notices.
-- Long commands in the background, output to a file, only the summary in the chat; through a context-window saver plugin's tools when one is installed.
+- Long commands in the background, output to a file, only the summary in the chat; through a context-window saver plugin if one is already part of the session.
 - Only the checks the change affects (documentation only → only the documentation check).
 - Short reports: three or four lines, plus the fixed report at the very end.
 - Commit at every clean point.
@@ -19,6 +19,6 @@ The coordinator states lean mode explicitly, with the current percentage and the
 
 ## Coordinator
 - No new steps; only finishing the ones that run, and only with the user's word.
-- No ultracode or workflows (already off from 80%).
+- No large parallel runs (already off from 80%).
 - Do not forward messages that need no answer.
 - Keep your own messages short; update `now.md` before the limit runs out so the next session can pick up.

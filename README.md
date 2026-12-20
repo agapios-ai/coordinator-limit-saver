@@ -50,10 +50,10 @@ The skill uses them if they are already installed; it never installs anything.
 
 ## Quick start
 
-1. In your project, open a chat and say: *"Use coordinator-limit-saver. Set up the project profile."* The skill asks six short questions (language, signal words, plan and decision log, example personas, commands, housekeeping) and writes `.claude/coordinator-limit-saver/profile.md`.
+1. In your project, open a chat and say: *"Use coordinator-limit-saver. Set up the project profile."* The skill asks six short questions (language, signal words, plan and decision log, example personas, commands, housekeeping) and writes `.limit-saver/profile.md`.
 2. Say: *"Announce the next step."* The coordinator reads the plan and sends an announcement: what, files, what is not included, what you will test, effort.
 3. Answer its questions one at a time, then reply with your start word (default `GO`).
-4. The coordinator writes `.claude/scratch/<step>/handoff.md` and starts a fresh step session (or, in plain mode, gives you one line to paste into a new session).
+4. The coordinator writes `.limit-saver/scratch/<step>/handoff.md` and starts a fresh step session (or, in plain mode, gives you one line to paste into a new session).
 5. The step session builds, asks through the coordinator when it must, and ends with a report and `notes.md`.
 6. The coordinator checks the result in git or CI, and waits for your approve word (default `APPROVED`) or `FIX`.
 
