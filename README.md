@@ -12,6 +12,28 @@ Unlike tools that save usage inside a single chat, it splits the work across a l
 
 State lives in small files (a one-screen snapshot, handoffs, verbatim answers, per-step notes), not in a chat that grows forever. A new or compacted session reads the files and is back in a few lines.
 
+## How it fits together
+
+```text
+                     you
+                    ▲   │   answers · GO · APPROVED / FIX
+                    │   ▼   (kept verbatim)
+      ┌──────────────────────────────┐      .limit-saver/scratch/
+      │       coordinator chat       │ <──>   coord/now.md   one-screen snapshot
+      │   plans · asks · verifies    │        coord/log.md   history
+      │         never codes          │
+      └──────────────────────────────┘
+           │                    ▲
+           │ handoff.md         │ report + notes.md
+           ▼                    │
+      ┌──────────────────────────────┐
+      │      fresh step session      │      one new session per step
+      │     builds one step only     │
+      │  test output → file, only a  │
+      │     summary enters chat      │
+      └──────────────────────────────┘
+```
+
 ## What it does for you
 
 - **Usage gates.** Checks usage before each step: no ultracode or workflows above 80% of the weekly limit, lean mode and no new steps from 90%, and asks you to `/compact` the coordinator above 70% context.
