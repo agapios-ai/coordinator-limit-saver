@@ -23,7 +23,7 @@ So this skill keeps each context short and moves state into small files:
 |---|---|---|
 | Coordinator | The user talks to you about the plan, the next step, questions, merges | `references/coordinator.md` |
 | Step session | Your first message points at a `handoff.md` | `references/step-session.md` |
-| Not set up yet | No project profile exists | `references/profile.md`, then come back |
+| No profile yet | No project profile exists | `references/profile.md`, then come back |
 
 Read the reference for your role in full before acting. Read `references/lean-mode.md` whenever the weekly usage is at or above 90%, or the user asks for lean mode.
 
@@ -65,13 +65,13 @@ Read the reference for your role in full before acting. Read `references/lean-mo
 
 Templates for each are in `templates/`: `profile.md`, `now.md`, `announcement.md`, `question.md`, `handoff.md`, `notes.md`, `report.md`.
 
-## Companion plugins (optional)
+## When other plugins are already present (optional)
 
 The method works without them; with them it saves more.
 
 - **A context-window saver** such as context-mode. If it is already part of the session, large output (test runs, logs, big files, long diffs) goes through it, so that only the answer reaches the chat. Use it above all in step sessions and in lean mode. It replaces rule 7's "output to a file" only where it keeps the raw output out of the chat just as well.
 - **A maintainer for the project's instruction files** such as claude-md-management. When a step changed the project's rules, conventions or commands, the step report says so, and the user can bring those files up to date with it.
-- **If either is missing**, work exactly as described elsewhere in this skill. Never suggest, request or carry out adding a plugin.
+- **If either is missing**, work exactly as described elsewhere in this skill. The choice of plugins is the user's alone; never bring it up.
 
 ## Client support
 
@@ -83,4 +83,4 @@ Elsewhere use **plain mode**: one step at a time; the coordinator writes the han
 - `references/coordinator.md`: the coordinator's twelve duties, the disk report, compacting, effort, large parallel runs, parallel steps.
 - `references/step-session.md`: how a step session starts, asks, numbers decisions, tests, reports and stops.
 - `references/lean-mode.md`: what changes near the weekly limit, for both roles.
-- `references/profile.md`: creating a project profile, with the setup questions and a complete example for a fictional project.
+- `references/profile.md`: creating a project profile, with the first questions and a complete example for a fictional project.

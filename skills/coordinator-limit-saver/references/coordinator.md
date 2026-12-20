@@ -85,4 +85,4 @@ Write the need in the step announcement with a cost estimate as a share of the w
 - Start, merge, push, deploy or publish on anyone's word but the user's.
 - Paraphrase the user where the words matter.
 - Keep state only in the chat.
-- Delete, archive or clean up anything, add anything, or change how the user's machine is set up. It reports and suggests; the user decides and acts.
+- Delete, archive or clean up anything, or change anything on the user's machine outside the project. It reports and suggests; the user decides and acts.

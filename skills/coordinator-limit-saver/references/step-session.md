@@ -4,7 +4,7 @@ A step session builds exactly one step, from one handoff file, in its own worktr
 
 ## 1. Start
 - Read the handoff in full, then the project profile, then the files the handoff says to read (rules files, earlier steps' `notes.md`).
-- Your first commit is the "start" commit: if the project keeps a numbered decision log, add the decision line that records the start word, quoting the user's words from the handoff; mark the step "in progress" in the plan file. Nothing else in that commit.
+- Your first commit is the "start" commit: if the project keeps a numbered decision log, write the decision line that records the start word, quoting the user's words from the handoff; mark the step "in progress" in the plan file. Nothing else in that commit.
 
 ## 2. Questions
 - Stop and ask for anything the profile lists as the user's decision (typically: data model, who may see or change what, security, a new dependency, anything the end user sees that the plan does not define, anything that costs money, anything irreversible). Decide alone on names, code layout and internal screens, and record those decisions.
