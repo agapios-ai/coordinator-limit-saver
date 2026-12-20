@@ -30,19 +30,14 @@ State lives in small files (a one-screen snapshot, handoffs, verbatim answers, p
 
 ## Install
 
-From a clone of this repository:
+In Claude Code:
 
 ```
-/plugin marketplace add /path/to/coordinator-limit-saver
+/plugin marketplace add agapios-ai/coordinator-limit-saver
 /plugin install coordinator-limit-saver@coordinator-limit-saver
 ```
 
-Once published on GitHub:
-
-```
-/plugin marketplace add OWNER/coordinator-limit-saver
-/plugin install coordinator-limit-saver@coordinator-limit-saver
-```
+From a local clone, use its path instead: `/plugin marketplace add /path/to/coordinator-limit-saver`.
 
 ## Quick start
 
