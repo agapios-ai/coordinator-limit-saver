@@ -30,6 +30,8 @@ State lives in small files (a one-screen snapshot, handoffs, verbatim answers, p
 
 ## Install
 
+This plugin contains only Markdown instructions and templates: it runs no code, sends no data and fetches nothing.
+
 In Claude Code:
 
 ```
