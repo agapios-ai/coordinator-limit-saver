@@ -1,9 +1,9 @@
 ---
-name: limit-saver
-description: Build big projects in small, coordinated Claude Code sessions - one lean coordinator chat that announces steps, asks the user and writes handoff files, and one fresh session per step that builds it. Use when the user wants to run a multi-step build across sessions, plan or announce the next step, write a step handoff, start, relay to or close a step session, check usage or disk before new work, compact the coordinator, or work lean near a usage limit. Also use inside a session that was started from a limit-saver handoff file.
+name: coordinator-limit-saver
+description: Build big projects in small, coordinated Claude Code sessions - one lean coordinator chat that announces steps, asks the user and writes handoff files, and one fresh session per step that builds it. Use when the user wants to run a multi-step build across sessions, plan or announce the next step, write a step handoff, start, relay to or close a step session, check usage or disk before new work, compact the coordinator, or work lean near a usage limit. Also use inside a session that was started from a coordinator-limit-saver handoff file.
 ---
 
-# limit-saver
+# coordinator-limit-saver
 
 Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.
 
@@ -29,7 +29,7 @@ Read the reference for your role in full before acting. Read `references/lean-mo
 
 ## Rules for both roles
 
-1. **Profile first.** Read the project profile (default `.claude/limit-saver/profile.md`, or the path the project's `CLAUDE.md` names). It holds the language, signal words, labels, example personas, logs, commands, forbidden actions and keep-list. With no profile, set one up (`references/profile.md`) before anything else.
+1. **Profile first.** Read the project profile (default `.claude/coordinator-limit-saver/profile.md`, or the path the project's `CLAUDE.md` names). It holds the language, signal words, labels, example personas, logs, commands, forbidden actions and keep-list. With no profile, set one up (`references/profile.md`) before anything else.
 2. **State lives in the scratch root** (default `.claude/scratch/`, kept out of git with a line in `.git/info/exclude`). Never in `/tmp` or a scratchpad that the system may wipe. If a step session's sandbox refuses writes there, it writes to the fallback notes folder named in its handoff.
 3. **The user's words go verbatim** into answers, handoffs and logs, in quotes, with the date. Your paraphrase may follow, marked as yours.
 4. **Signal words** come from the profile (defaults: `GO` to start a step, `APPROVED` to close it, `FIX` to reopen it). Nothing starts without the start word, unless the user has said in words to go ahead without it; record those words.

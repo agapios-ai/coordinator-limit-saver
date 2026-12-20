@@ -1,19 +1,19 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "limit-saver",
-  "description": "Marketplace for the limit-saver plugin.",
+  "name": "coordinator-limit-saver",
+  "description": "Marketplace for the coordinator-limit-saver plugin.",
   "owner": {
-    "name": "limit-saver contributors"
+    "name": "coordinator-limit-saver contributors"
   },
   "plugins": [
     {
-      "name": "limit-saver",
+      "name": "coordinator-limit-saver",
       "source": "./",
       "description": "Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.",
       "version": "0.1.0",
       "category": "productivity",
       "author": {
-        "name": "limit-saver contributors"
+        "name": "coordinator-limit-saver contributors"
       }
     }
   ]

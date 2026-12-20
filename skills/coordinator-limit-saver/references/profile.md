@@ -2,7 +2,7 @@
 
 The profile holds everything project-specific, so the skill itself stays generic. Both roles read it first.
 
-- Default path: `.claude/limit-saver/profile.md` in the project. A different path is fine if the project's `CLAUDE.md` names it.
+- Default path: `.claude/coordinator-limit-saver/profile.md` in the project. A different path is fine if the project's `CLAUDE.md` names it.
 - Keep it short (one or two screens). Details belong in the project's own docs; the profile points at them.
 - It may be private (kept out of git) or committed; the user decides.
 
@@ -22,7 +22,7 @@ Optional: a **source label**. If the user follows an external spec, consultant o
 ## Example: a fictional project
 
 ```markdown
-# limit-saver profile: Shelfwise (library lending app)
+# coordinator-limit-saver profile: Shelfwise (library lending app)
 
 ## Language
 - Questions, reports, docs: English. Code, names, commits: English.

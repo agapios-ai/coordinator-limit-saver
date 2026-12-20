@@ -1,11 +1,13 @@
-# limit-saver
+# coordinator-limit-saver
 
 **Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.**
 
-limit-saver is a Claude Code plugin with one skill. It turns a long project into a sequence of small steps:
+coordinator-limit-saver is a Claude Code plugin with one skill. It turns a long project into a sequence of small steps:
 
 - a **coordinator** chat that talks to you, announces each step, asks you questions one at a time, writes a handoff file, and closes the step. It never writes code, so its context stays small;
 - one **fresh step session** per step, started from that handoff file, which builds the step, asks through the coordinator, and ends with a fixed-format report and a notes file.
+
+Unlike tools that save usage inside a single chat, it splits the work across a lean coordinator chat and one fresh linked session per step, joined by handoff files and a per-step approval.
 
 State lives in small files (a one-screen snapshot, handoffs, verbatim answers, per-step notes), not in a chat that grows forever. A new or compacted session reads the files and is back in a few lines.
 
@@ -32,20 +34,20 @@ In the project it was built for, this cut usage per step roughly in half compare
 From a clone of this repository:
 
 ```
-/plugin marketplace add /path/to/limit-saver
-/plugin install limit-saver@limit-saver
+/plugin marketplace add /path/to/coordinator-limit-saver
+/plugin install coordinator-limit-saver@coordinator-limit-saver
 ```
 
 Once published on GitHub:
 
 ```
-/plugin marketplace add OWNER/limit-saver
-/plugin install limit-saver@limit-saver
+/plugin marketplace add OWNER/coordinator-limit-saver
+/plugin install coordinator-limit-saver@coordinator-limit-saver
 ```
 
 ## Quick start
 
-1. In your project, open a chat and say: *"Use limit-saver. Set up the project profile."* The skill asks six short questions (language, signal words, plan and decision log, example personas, commands, housekeeping) and writes `.claude/limit-saver/profile.md`.
+1. In your project, open a chat and say: *"Use coordinator-limit-saver. Set up the project profile."* The skill asks six short questions (language, signal words, plan and decision log, example personas, commands, housekeeping) and writes `.claude/coordinator-limit-saver/profile.md`.
 2. Say: *"Announce the next step."* The coordinator reads the plan and sends an announcement: what, files, what is not included, what you will test, effort.
 3. Answer its questions one at a time, then reply with your start word (default `GO`).
 4. The coordinator writes `.claude/scratch/<step>/handoff.md` and starts a fresh step session (or, in plain mode, gives you one line to paste into a new session).
@@ -78,9 +80,9 @@ You:          APPROVED, merge and push.
 ```
 .claude-plugin/plugin.json        plugin manifest
 .claude-plugin/marketplace.json   single-plugin marketplace
-skills/limit-saver/SKILL.md       the skill: roles, rules, file layout
-skills/limit-saver/references/    coordinator, step session, lean mode, profile setup
-skills/limit-saver/templates/     profile, snapshot, announcement, question, handoff, notes, report
+skills/coordinator-limit-saver/SKILL.md       the skill: roles, rules, file layout
+skills/coordinator-limit-saver/references/    coordinator, step session, lean mode, profile setup
+skills/coordinator-limit-saver/templates/     profile, snapshot, announcement, question, handoff, notes, report
 ```
 
 ## Licence

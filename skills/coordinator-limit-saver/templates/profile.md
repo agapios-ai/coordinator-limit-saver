@@ -1,4 +1,4 @@
-# limit-saver profile: <project name>
+# coordinator-limit-saver profile: <project name>
 
 ## Language
 - Questions, reports, docs: <language>. Code, names, commits: <language>.
