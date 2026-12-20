@@ -1,0 +1,19 @@
+{
+  "name": "limit-saver",
+  "version": "0.1.0",
+  "description": "Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.",
+  "author": {
+    "name": "limit-saver contributors"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "claude-code",
+    "skill",
+    "usage-limits",
+    "coordination",
+    "sessions",
+    "handoff",
+    "project-management"
+  ],
+  "skills": "./skills/"
+}
