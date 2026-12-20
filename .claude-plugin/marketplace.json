@@ -3,7 +3,8 @@
   "name": "coordinator-limit-saver",
   "description": "Marketplace for the coordinator-limit-saver plugin.",
   "owner": {
-    "name": "coordinator-limit-saver contributors"
+    "name": "Agapios Chatziioannidis",
+    "url": "https://github.com/agapios-ai"
   },
   "plugins": [
     {
@@ -13,7 +14,8 @@
       "version": "0.1.0",
       "category": "productivity",
       "author": {
-        "name": "coordinator-limit-saver contributors"
+        "name": "Agapios Chatziioannidis",
+        "url": "https://github.com/agapios-ai"
       }
     }
   ]

@@ -3,7 +3,8 @@
   "version": "0.1.0",
   "description": "Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.",
   "author": {
-    "name": "coordinator-limit-saver contributors"
+    "name": "Agapios Chatziioannidis",
+    "url": "https://github.com/agapios-ai"
   },
   "license": "Apache-2.0",
   "keywords": [
