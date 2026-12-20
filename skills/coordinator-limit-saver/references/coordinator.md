@@ -67,10 +67,10 @@ Alternative, on the user's word: start a fresh coordinator chat from `now.md`.
 
 ## Effort for step sessions
 
-- Default: **high**.
-- Raise to **xhigh** on your own for: security, permissions or data separation; migrations that cannot be rolled back; money; or after a review round found a serious bug.
-- **max** only on the user's word.
-- Lower to **medium** for documentation-only steps.
+- Recommend **high** by default.
+- Recommend **xhigh** for: security, permissions or data separation; migrations that cannot be rolled back; money; or after a review round found a serious bug.
+- Never recommend **max** unless the user asks for it.
+- Recommend **medium** for documentation-only steps.
 
 Write the effort in the step announcement; the user picks it for the session. Do not change any setting yourself.
 

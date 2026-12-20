@@ -43,20 +43,10 @@ From a local clone, use its path instead: `/plugin marketplace add /path/to/coor
 
 ## Works best with
 
-Two independent plugins make the method cheaper still. They are not part of this project and are not copied here; each installs from its authors' own source, under its own licence. The skill uses them when they are installed and works without them.
+- **[context-mode](https://github.com/mksglu/context-mode)** by Mert Koseoglu, Elastic License 2.0.
+- **[claude-md-management](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management)** by Anthropic, Apache License 2.0.
 
-- **[context-mode](https://github.com/mksglu/context-mode)** by Mert Koseoglu (Elastic License 2.0): keeps large tool output (tests, logs, big files) out of the context window. Step sessions and lean mode route large output through it.
-- **[claude-md-management](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management)** by Anthropic: audits and revises `CLAUDE.md`. Steps that change the project's rules end with a `CLAUDE.md` check.
-
-For your information, this is how their authors publish them. This plugin never installs them or asks Claude to; whether to add them is your choice.
-
-```
-/plugin marketplace add mksglu/context-mode
-/plugin install context-mode@context-mode
-/plugin install claude-md-management@claude-plugins-official
-```
-
-claude-md-management comes from Anthropic's official marketplace, which Claude Code usually has already.
+The skill uses them if they are already installed; it never installs anything.
 
 ## Quick start
 
