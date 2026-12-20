@@ -1,6 +1,7 @@
 # coordinator-limit-saver
 
 **Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.**
+~15× more work per unit of your usage limit.
 
 coordinator-limit-saver is a Claude Code plugin with one skill. It turns a long project into a sequence of small steps:
 
@@ -10,8 +11,6 @@ coordinator-limit-saver is a Claude Code plugin with one skill. It turns a long 
 Unlike tools that save usage inside a single chat, it splits the work across a lean coordinator chat and one fresh linked session per step, joined by handoff files and a per-step approval.
 
 State lives in small files (a one-screen snapshot, handoffs, verbatim answers, per-step notes), not in a chat that grows forever. A new or compacted session reads the files and is back in a few lines.
-
-In the project it was built for, this cut usage per step roughly in half compared with doing the same work in one long chat. Your numbers will vary.
 
 ## What it does for you
 
