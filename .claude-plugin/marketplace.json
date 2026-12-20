@@ -11,28 +11,12 @@
       "name": "coordinator-limit-saver",
       "source": "./",
       "description": "Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "productivity",
       "author": {
         "name": "Agapios Chatziioannidis",
         "url": "https://github.com/agapios-ai"
       }
-    },
-    {
-      "name": "context-mode",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/mksglu/context-mode.git",
-        "path": "plugins/claude-code"
-      },
-      "description": "Companion (not part of coordinator-limit-saver): keeps large tool output out of the context window. By Mert Koseoglu, Elastic License 2.0; installed from its own repository.",
-      "author": {
-        "name": "Mert Koseoglu",
-        "url": "https://github.com/mksglu"
-      },
-      "homepage": "https://github.com/mksglu/context-mode",
-      "license": "Elastic-2.0",
-      "category": "productivity"
     }
   ]
 }

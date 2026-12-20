@@ -30,7 +30,7 @@ Read the reference for your role in full before acting. Read `references/lean-mo
 ## Rules for both roles
 
 1. **Profile first.** Read the project profile (default `.claude/coordinator-limit-saver/profile.md`, or the path the project's `CLAUDE.md` names). It holds the language, signal words, labels, example personas, logs, commands, forbidden actions and keep-list. With no profile, set one up (`references/profile.md`) before anything else.
-2. **State lives in the scratch root** (default `.claude/scratch/`, kept out of git with a line in `.git/info/exclude`). Never in `/tmp` or a scratchpad that the system may wipe. If a step session's sandbox refuses writes there, it writes to the fallback notes folder named in its handoff.
+2. **State lives in the scratch root** (default `.claude/scratch/`, inside the project; suggest that the user keep it out of git, for example with a line in `.gitignore` or `.git/info/exclude`). Never in `/tmp` or a scratchpad that the system may wipe. If a step session's sandbox refuses writes there, it writes to the fallback notes folder named in its handoff.
 3. **The user's words go verbatim** into answers, handoffs and logs, in quotes, with the date. Your paraphrase may follow, marked as yours.
 4. **Signal words** come from the profile (defaults: `GO` to start a step, `APPROVED` to close it, `FIX` to reopen it). Nothing starts without the start word, unless the user has said in words to go ahead without it; record those words.
 5. **Never push, merge, deploy, publish, delete a branch, or run anything irreversible** without the user's own word for that exact action, relayed verbatim. Approval of one action does not cover the next.
@@ -71,18 +71,18 @@ The method works without them; with them it saves more.
 
 - **A context-window saver** such as context-mode. When one is installed, large output (test runs, logs, big files, long diffs) goes through its tools instead of plain shell or file reads: for example its sandboxed execute tool that returns only what the code prints, and its search over indexed output. Use it above all in step sessions and in lean mode. It replaces rule 7's "output to a file" only where it keeps the raw output out of the context just as well.
 - **A CLAUDE.md maintainer** such as claude-md-management. When one is installed, at the end of every step that changed the project's rules, conventions or commands, run its audit or revise skill on `CLAUDE.md` before the report, and list what it changed under the report's decisions.
-- **If either is missing**, the coordinator says so **once** (at setup or the first announcement), with the install commands from the README, and records in the profile that it did. It never asks again and never blocks on it.
+- **If either is missing**, work exactly as described elsewhere in this skill. Do not suggest, request or run the installation of any plugin.
 
-Check for them by the tools and skills your session lists; never by their names alone.
+Use them only if they are already installed: check by the tools and skills your session lists, never by their names alone.
 
 ## Client support
 
-The full method needs the **Claude desktop app** (Code tab): linked sessions that the coordinator starts and messages, a usage readout, session archiving and worktrees.
+The full method needs the **Claude desktop app** (Code tab): linked sessions that the coordinator starts and messages, a usage readout and worktrees.
 Elsewhere use **plain mode**: one step at a time; the coordinator writes the handoff and tells the user to open a new session with `Read <path>/handoff.md and follow it`; the user carries questions and answers between the two chats by copy and paste, and the step session writes its report into `<step-id>/report.md` for the coordinator to read.
 
 ## References
 
-- `references/coordinator.md`: the coordinator's twelve duties, disk and cleanup, compacting, effort and ultracode, parallel steps.
+- `references/coordinator.md`: the coordinator's twelve duties, the disk report, compacting, effort and ultracode, parallel steps.
 - `references/step-session.md`: how a step session starts, asks, numbers decisions, tests, reports and stops.
 - `references/lean-mode.md`: what changes near the weekly limit, for both roles.
 - `references/profile.md`: setting up a project profile, with the setup questions and a complete example for a fictional project.

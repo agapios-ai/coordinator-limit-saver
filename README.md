@@ -19,13 +19,13 @@ State lives in small files (a one-screen snapshot, handoffs, verbatim answers, p
 - **Command output to files.** Test and build output never floods the context; only counts and the first failure come back.
 - **Questions one at a time**, with a concrete example from your product's world and the recommended option marked.
 - **Your words verbatim.** Answers and approvals are recorded exactly as you wrote them; nothing is pushed, merged, deployed or published without your word for that action.
-- **Disk and cleanup.** Checks free space before new worktrees and, if you allow it, archives finished sessions that are merged, pushed, clean and not on your keep-list.
+- **Disk report.** Checks free space before new worktrees and tells you which finished steps look safe to archive or remove (merged, pushed, clean, not on your keep-list). It never deletes or archives anything itself; you decide.
 - **Effort.** Step sessions start at high, go to xhigh for security, irreversible migrations, money or after a serious review finding, and drop to medium for docs-only steps.
 - **Notes per step.** Each step leaves lessons and traps for the next step that touches the same files.
 
 ## Requirements
 
-- Claude Code. The full method uses the **Claude desktop app** (Code tab) for linked sessions the coordinator can start and message, a usage readout, worktrees and session archiving.
+- Claude Code. The full method uses the **Claude desktop app** (Code tab) for linked sessions the coordinator can start and message, a usage readout and worktrees.
 - Elsewhere (terminal, IDE) it runs in **plain mode**: one step at a time, and you carry questions and answers between the two chats by copy and paste.
 
 ## Install
@@ -48,15 +48,15 @@ Two independent plugins make the method cheaper still. They are not part of this
 - **[context-mode](https://github.com/mksglu/context-mode)** by Mert Koseoglu (Elastic License 2.0): keeps large tool output (tests, logs, big files) out of the context window. Step sessions and lean mode route large output through it.
 - **[claude-md-management](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management)** by Anthropic: audits and revises `CLAUDE.md`. Steps that change the project's rules end with a `CLAUDE.md` check.
 
-All three in one go (after adding this marketplace as above):
+For your information, this is how their authors publish them. This plugin never installs them or asks Claude to; whether to add them is your choice.
 
 ```
-/plugin install context-mode@coordinator-limit-saver
+/plugin marketplace add mksglu/context-mode
+/plugin install context-mode@context-mode
 /plugin install claude-md-management@claude-plugins-official
 ```
 
-Our marketplace lists context-mode by pointing at its own repository. claude-md-management comes from Anthropic's official marketplace, which Claude Code usually has already; if not, add it with `/plugin marketplace add anthropics/claude-plugins-official`.
-If you already installed context-mode from its own marketplace (`/plugin marketplace add mksglu/context-mode`, then `/plugin install context-mode@context-mode`), keep that one and skip the first line.
+claude-md-management comes from Anthropic's official marketplace, which Claude Code usually has already.
 
 ## Quick start
 

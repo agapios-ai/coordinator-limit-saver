@@ -34,5 +34,4 @@
 
 ## Housekeeping
 - Worktree size: <about N GB>
-- Standing cleanup permission: <yes | no>
-- Keep-list: <sessions never archived>
+- Keep-list: <sessions never suggested for cleanup>

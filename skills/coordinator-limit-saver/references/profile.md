@@ -15,7 +15,7 @@ With no profile, ask the user these questions **one at a time** (each with a sho
 3. **Plan and decision log.** Where is the step plan, and is there a numbered decision log? (Default: `docs/PLAN.md` with a step table; `docs/DECISIONS.md` numbered without gaps.)
 4. **Example personas.** Two or three named people from the product's world for examples in questions (an admin, a staff member, an end user).
 5. **Commands and limits.** How to run the tests, the quick checks, the generators; what must never be run by an agent (deploys, releases, production secrets); quiet hours for servers.
-6. **Housekeeping.** Typical worktree size, standing permission to archive finished sessions (yes/no), and the keep-list of sessions never to archive.
+6. **Housekeeping.** Typical worktree size, and the keep-list of sessions never to suggest for cleanup. (The coordinator only reports disk use; the user does any cleanup.)
 
 Optional: a **source label**. If the user follows an external spec, consultant or client brief, questions mark the option that source supports (for example "(per the spec)") or say the source is silent.
 
@@ -58,6 +58,5 @@ Optional: a **source label**. If the user follows an external spec, consultant o
 
 ## Housekeeping
 - Worktree size: about 6 GB.
-- Standing cleanup permission: yes (merged + pushed + clean + not on keep-list).
 - Keep-list: the "mobile beta" session.
 ```
