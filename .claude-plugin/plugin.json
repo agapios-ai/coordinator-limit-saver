@@ -7,6 +7,11 @@
     "url": "https://github.com/agapios-ai"
   },
   "license": "Apache-2.0",
+  "homepage": "https://github.com/agapios-ai/coordinator-limit-saver",
+  "repository": "https://github.com/agapios-ai/coordinator-limit-saver",
+  "supportUrl": "https://github.com/agapios-ai/coordinator-limit-saver/issues",
+  "documentationUrl": "https://github.com/agapios-ai/coordinator-limit-saver#readme",
+  "privacyPolicyUrl": "https://github.com/agapios-ai/coordinator-limit-saver/blob/main/PRIVACY.md",
   "keywords": [
     "claude-code",
     "skill",
