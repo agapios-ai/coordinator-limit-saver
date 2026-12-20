@@ -39,6 +39,23 @@ In Claude Code:
 
 From a local clone, use its path instead: `/plugin marketplace add /path/to/coordinator-limit-saver`.
 
+## Works best with
+
+Two independent plugins make the method cheaper still. They are not part of this project and are not copied here; each installs from its authors' own source, under its own licence. The skill uses them when they are installed and works without them.
+
+- **[context-mode](https://github.com/mksglu/context-mode)** by Mert Koseoglu (Elastic License 2.0): keeps large tool output (tests, logs, big files) out of the context window. Step sessions and lean mode route large output through it.
+- **[claude-md-management](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-md-management)** by Anthropic: audits and revises `CLAUDE.md`. Steps that change the project's rules end with a `CLAUDE.md` check.
+
+All three in one go (after adding this marketplace as above):
+
+```
+/plugin install context-mode@coordinator-limit-saver
+/plugin install claude-md-management@claude-plugins-official
+```
+
+Our marketplace lists context-mode by pointing at its own repository. claude-md-management comes from Anthropic's official marketplace, which Claude Code usually has already; if not, add it with `/plugin marketplace add anthropics/claude-plugins-official`.
+If you already installed context-mode from its own marketplace (`/plugin marketplace add mksglu/context-mode`, then `/plugin install context-mode@context-mode`), keep that one and skip the first line.
+
 ## Quick start
 
 1. In your project, open a chat and say: *"Use coordinator-limit-saver. Set up the project profile."* The skill asks six short questions (language, signal words, plan and decision log, example personas, commands, housekeeping) and writes `.claude/coordinator-limit-saver/profile.md`.

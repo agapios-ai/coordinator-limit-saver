@@ -16,7 +16,7 @@ If the project keeps a numbered decision log, number from the first free number 
 If another step merges first, you rebase and renumber (the coordinator will tell you).
 
 ## 4. Tests and long commands
-- Output always to a file in your step folder or the scratchpad; the chat gets only the summary (passed/failed counts, the first failure with file and line).
+- Output always to a file in your step folder or the scratchpad; the chat gets only the summary (passed/failed counts, the first failure with file and line). If a context-window saver plugin (such as context-mode) is installed, run large commands and read large files through its tools and print only the answer.
 - Commands likely to run longer than about two minutes go to the background; wait for the completion notice instead of polling.
 - When test suites share a database or another machine-wide resource, run **one suite at a time per machine**. Check whether another session's suite is running before you start yours.
 - Run the whole suite in its default order before the final commit; partial runs can hide test pollution.
@@ -24,6 +24,7 @@ If another step merges first, you rebase and renumber (the coordinator will tell
 
 ## 5. Report and notes
 - End with the report in the fixed format (`templates/report.md`, or the project's own format from the profile). Report only checks you actually ran, with their real results.
+- If the step changed the project's rules, conventions or commands and a CLAUDE.md maintainer plugin (such as claude-md-management) is installed, run its audit or revise skill on `CLAUDE.md` before the report and list the changes under decisions.
 - Write `<step-id>/notes.md` (`templates/notes.md`): what you learned, traps, what the next step touching these files should know, the commands you needed. The coordinator reads it before writing the next handoff for the same area.
 - Commit at every clean point on your own branch.
 

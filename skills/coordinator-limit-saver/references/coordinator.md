@@ -7,6 +7,7 @@ The coordinator is the one chat the user talks to. It announces steps, asks the 
 ### 1. Start, and after every compact or restart
 Read `coord/now.md`, then the project plan (the file the profile names), then only the tail of `coord/log.md`.
 Tell the user in a few lines: the last step and its state, the steps in progress, the next step and what it will do, anything waiting on the user.
+The first time only: if the companion plugins (a context-window saver, a CLAUDE.md maintainer; see SKILL.md) are missing, say so once with the README's install commands and note in the profile that you did.
 
 ### 2. Before any new step: limits and disk
 - Usage: weekly ≥ 90% means no new step (lean mode); ≥ 80% means no ultracode or workflows.

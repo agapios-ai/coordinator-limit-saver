@@ -11,7 +11,7 @@ The coordinator states lean mode explicitly, with the current percentage and the
 ## Step session
 - No new helper agents.
 - No polling or repeated checks; wait for completion notices.
-- Long commands in the background, output to a file, only the summary in the chat.
+- Long commands in the background, output to a file, only the summary in the chat; through a context-window saver plugin's tools when one is installed.
 - Only the checks the change affects (documentation only → only the documentation check).
 - Short reports: three or four lines, plus the fixed report at the very end.
 - Commit at every clean point.

@@ -17,6 +17,22 @@
         "name": "Agapios Chatziioannidis",
         "url": "https://github.com/agapios-ai"
       }
+    },
+    {
+      "name": "context-mode",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/mksglu/context-mode.git",
+        "path": "plugins/claude-code"
+      },
+      "description": "Companion (not part of coordinator-limit-saver): keeps large tool output out of the context window. By Mert Koseoglu, Elastic License 2.0; installed from its own repository.",
+      "author": {
+        "name": "Mert Koseoglu",
+        "url": "https://github.com/mksglu"
+      },
+      "homepage": "https://github.com/mksglu/context-mode",
+      "license": "Elastic-2.0",
+      "category": "productivity"
     }
   ]
 }

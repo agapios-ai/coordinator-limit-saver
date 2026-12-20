@@ -65,6 +65,16 @@ Read the reference for your role in full before acting. Read `references/lean-mo
 
 Templates for each are in `templates/`: `profile.md`, `now.md`, `announcement.md`, `question.md`, `handoff.md`, `notes.md`, `report.md`.
 
+## Companion plugins (optional)
+
+The method works without them; with them it saves more.
+
+- **A context-window saver** such as context-mode. When one is installed, large output (test runs, logs, big files, long diffs) goes through its tools instead of plain shell or file reads: for example its sandboxed execute tool that returns only what the code prints, and its search over indexed output. Use it above all in step sessions and in lean mode. It replaces rule 7's "output to a file" only where it keeps the raw output out of the context just as well.
+- **A CLAUDE.md maintainer** such as claude-md-management. When one is installed, at the end of every step that changed the project's rules, conventions or commands, run its audit or revise skill on `CLAUDE.md` before the report, and list what it changed under the report's decisions.
+- **If either is missing**, the coordinator says so **once** (at setup or the first announcement), with the install commands from the README, and records in the profile that it did. It never asks again and never blocks on it.
+
+Check for them by the tools and skills your session lists; never by their names alone.
+
 ## Client support
 
 The full method needs the **Claude desktop app** (Code tab): linked sessions that the coordinator starts and messages, a usage readout, session archiving and worktrees.
