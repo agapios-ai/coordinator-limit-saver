@@ -54,7 +54,9 @@ State lives in small files (a one-screen snapshot, handoffs, verbatim answers, p
 
 This plugin contains only Markdown instructions and templates: it runs no code, sends no data and fetches nothing.
 
-In Claude Code:
+From Claude's plugin directory: [Coordinator Limit Saver](https://claude.ai/plugins/id/f3e1d918-0205-4eeb-8aab-542880e6d874%40anthropic-plugin-directory), then **Add**.
+
+Or in Claude Code:
 
 ```
 /plugin marketplace add agapios-ai/coordinator-limit-saver
