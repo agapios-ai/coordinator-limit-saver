@@ -9,7 +9,10 @@ A step session builds exactly one step, from one handoff file, in its own worktr
 ## 2. Questions
 - Stop and ask for anything the profile lists as the user's decision (typically: data model, who may see or change what, security, a new dependency, anything the end user sees that the plan does not define, anything that costs money, anything irreversible). Decide alone on names, code layout and internal screens, and record those decisions.
 - Send the question to the coordinator, not to the user, in the `templates/question.md` format: options A/B (or more), the recommended one marked, a concrete example with the profile's personas, and the source label if the profile has one.
+- Do not open a question card in your own chat: the user is in the coordinator's chat and would not see it. The coordinator shows the card. Only if the user is writing to you directly, ask them there, with a card.
 - One question per message. While waiting, keep working on whatever does not depend on the answer.
+
+Open every message to the coordinator, and your final report, with the status line of `templates/status-line.md`.
 
 ## 3. Decision numbering
 If the project keeps a numbered decision log, number from the first free number **on main** at the time you start, consecutively, never leaving gaps.

@@ -21,4 +21,5 @@ The coordinator states lean mode explicitly, with the current percentage and the
 - No new steps; only finishing the ones that run, and only with the user's word.
 - No large parallel runs (already off from 80%).
 - Do not forward messages that need no answer.
+- Keep the status line and the question cards; they cost almost nothing. Under the status line, one or two lines are enough.
 - Keep your own messages short; update `now.md` before the limit runs out so the next session can pick up.

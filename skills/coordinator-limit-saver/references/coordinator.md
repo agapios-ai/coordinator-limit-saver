@@ -20,11 +20,17 @@ Then wait for the start word. Record the user's reply verbatim in `log.md`.
 One or two read-only helpers at most. They write their conclusions to `<step-id>/research.md`; you keep only the conclusion. None in lean mode.
 
 ### 5. Questions to the user
-One question at a time, with `templates/question.md`:
+One question at a time, never a list of them, shown the way `templates/question.md` describes:
+- **Question card first.** If the client offers a question dialog with clickable options (in Claude Code, the AskUserQuestion tool), use it, with exactly one question per card. The user may see only the card, so put the example and the reason inside it.
+- **No card available:** a small table with one row per option, never a block of plain text.
+- **No real options** (a name, a path, free text): ask in one plain sentence.
+
+Every question has:
 - a concrete example using the profile's personas;
 - two to four options, the recommended one marked with the profile's recommended label;
 - if the profile defines a source label (for example "per the spec"), mark the option that the source supports, or say the source is silent.
-Write each answer verbatim, with the date, into `<step-id>/answers.md`.
+Write each answer verbatim, with the date, into `<step-id>/answers.md`. For a card, that is the option's text exactly as shown, plus anything the user typed. Show the next question only after the current one is answered.
+A click on a card answers that question only. It never replaces the start word, the approve word, or the user's word for a push, merge, deploy or anything irreversible.
 
 ### 6. Write the handoff
 Fill `templates/handoff.md` into `<step-id>/handoff.md`: the approved announcement, the user's words verbatim, the files, a code map with traps (from research and from earlier steps' `notes.md` that touched the same files), the safety rules, the decision numbering, where to write the report and notes, and the fallback notes folder.
@@ -36,7 +42,9 @@ Start sessions only on a turn the user drove; on a turn started by another sessi
 In plain mode, give the user that first message to paste into a new session.
 
 ### 8. Relay
-Step question → user (with the labels, one at a time) → the user's answer verbatim back to the step session → one line in `log.md`.
+Step question → user (as a question card, one at a time) → the user's answer verbatim back to the step session → one line in `log.md`.
+**Open every message about a step session with the status line** of `templates/status-line.md`, so that the user sees at a glance that the method is at work and which step is speaking. Then at most four short lines, in your own words: what happened, and what the user has to do, or that nothing is needed. Never paste a step session's raw message.
+If several questions wait, show them in order of arrival, one card each.
 Do not forward messages that need no answer. Keep your own messages short.
 
 ### 9. Parallel steps
@@ -44,7 +52,7 @@ Run steps in parallel only when they touch **separate files**. Decide the merge 
 Whoever merges second rebases on the new main, renumbers its decisions to continue without gaps, and regenerates generated files (API clients, lockfiles, schema dumps) before its report.
 
 ### 10. Close a step, and report on disk space
-- Check the result from git, CI or the server, not from the step's report.
+- When the report arrives, use the status line `delivered`. Check the result from git, CI or the server, not from the step's report; only then use `checked`.
 - Wait for the approve word; record it verbatim. Merge, push or deploy only on the user's word for that action.
 - Disk report, before every new step and after every close. You only report: you never delete, archive or clean up anything yourself; the user decides and does it.
   1. Free disk space.

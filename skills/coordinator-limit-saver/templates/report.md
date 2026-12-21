@@ -1,3 +1,5 @@
+<status line, state: delivered>
+
 STEP <id> — DELIVERED
 WHAT I BUILT        <3-8 plain lines>
 NOT INCLUDED        <what is explicitly left for a later step>

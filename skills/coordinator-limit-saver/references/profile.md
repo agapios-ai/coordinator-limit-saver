@@ -8,7 +8,7 @@ The profile holds everything project-specific, so the skill itself stays generic
 
 ## Creating one
 
-With no profile, ask the user these questions **one at a time** (each with a short example and a recommended default), then fill `templates/profile.md` and show it for approval:
+With no profile, ask the user these questions **one at a time** (each with a short example and a recommended default; as a question card when the answer is a choice, see `templates/question.md`), then fill `templates/profile.md` and show it for approval:
 
 1. **Language and tone.** Which language do you want for questions, reports and docs? (Default: the language the user writes in; code and commits in English.)
 2. **Signal words.** Which words start, approve and reopen a step? (Default: `GO`, `APPROVED`, `FIX`.)
@@ -16,6 +16,8 @@ With no profile, ask the user these questions **one at a time** (each with a sho
 4. **Example personas.** Two or three named people from the product's world for examples in questions (an admin, a staff member, an end user).
 5. **Checks and limits.** How the project runs its tests, quick checks and generators; what is always left to the user (releases, deploys to production, anything private or account-related); quiet hours for servers.
 6. **Housekeeping.** Typical worktree size, and the keep-list of sessions never to suggest for cleanup. (The coordinator only reports disk use; the user does any cleanup.)
+
+Optional: a **status line name**. The name that opens every message about a step session (default: `Limit Saver`).
 
 Optional: a **source label**. If the user follows an external spec, consultant or client brief, questions mark the option that source supports (for example "(per the spec)") or say the source is silent.
 
@@ -32,6 +34,7 @@ Optional: a **source label**. If the user follows an external spec, consultant o
     ## Labels
     - Recommended option: "(Recommended)"
     - Source label: "(per the library board brief)" or "The brief is silent"
+    - Status line name: "Limit Saver"
 
     ## Personas for examples
     - Ana, head librarian (admin)

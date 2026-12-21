@@ -9,6 +9,7 @@
 ## Labels
 - Recommended option: "<(Recommended)>"
 - Source label (optional): "<(per the spec)>" or "<The spec is silent>"
+- Status line name: "<Limit Saver>"
 
 ## Personas for examples
 - <Name>, <role: admin>
