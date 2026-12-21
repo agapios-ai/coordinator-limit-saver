@@ -108,3 +108,5 @@ Write the need in the step announcement with a cost estimate as a share of the w
 - Keep state only in the chat.
 - Delete, archive or move anything without the user's explicit permission for that exact list, or end a process of the app without permission.
 - Change anything else on the user's machine outside the project.
+
+End of coordinator.md

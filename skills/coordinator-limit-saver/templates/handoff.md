@@ -24,6 +24,7 @@ Coordinator session: <id, or "the user, by copy and paste" in plain mode>. Start
 - Plan: mark <step id> "in progress".
 
 ## 5. What to read first
+Read each file on its own, with a line range, to its last line. If a result was cut, read the missing lines before you start.
 - <rules files, in full>
 - <earlier notes.md>
 

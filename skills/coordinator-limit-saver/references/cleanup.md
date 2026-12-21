@@ -43,3 +43,5 @@ If a check cannot be done, treat it as failed.
 - Then report: what was done, how much space came back, what was left and why. Write the list and the user's words in `log.md`.
 
 Permission for one list never covers the next one.
+
+End of cleanup.md

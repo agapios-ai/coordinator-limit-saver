@@ -66,3 +66,5 @@ Every handoff names the other running steps, the shared files and which step mer
 - full test suites are already queuing.
 
 It is a recommendation: the user decides. Use the waiting time to prepare the next steps (section 1).
+
+End of starting.md

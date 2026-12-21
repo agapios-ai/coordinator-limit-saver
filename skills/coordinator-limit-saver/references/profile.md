@@ -65,3 +65,5 @@ Optional: a **source label**. If the user follows an external spec, consultant o
     - Worktree size: about 6 GB. Keep free: 20 GB.
     - Folder limits: 5,000 files or 500 MB.
     - Keep-list: the "mobile beta" session.
+
+End of profile.md

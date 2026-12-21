@@ -25,7 +25,29 @@ So this skill keeps each context short and moves state into small files:
 | Step session | Your first message points at a `handoff.md` | `references/step-session.md` |
 | No profile yet | No project profile exists | `references/profile.md`, then come back |
 
-Read the reference for your role in full before acting. Read `references/lean-mode.md` whenever the weekly usage is at or above 90%, or the user asks for lean mode.
+Read the reference for your role in full before acting. The coordinator also reads `references/starting.md` before preparing or starting a step, and `templates/status-line.md` before its first message about a step. Read `references/lean-mode.md` whenever the weekly usage is at or above 90%, or the user asks for lean mode.
+
+### Read whole files, not pieces
+
+Some tools and plugins shorten long output without making it obvious, and rules get lost that way.
+
+- Read each file on its own with the file reader, giving a line range (offset 1, limit 200). Do not print files with a shell command, and do not read several in one call.
+- Every reference ends with the line "End of <file name>". If you did not see that line, or the result says that it was cut, you have not read the file: read the missing lines before you act.
+- The same goes for the profile, the handoff, `now.md` and the project plan. If a plan is too long to read whole, read its step table and its current state in full, and tell the user which parts you did not read.
+
+## Coordinator: what to do every time
+
+| Moment | Always |
+|---|---|
+| Start of a conversation, after a compact or restart | Read `now.md`, the project plan and the end of `log.md`; then tell the user where things stand |
+| Before a step starts | Usage, disk and folder check; handoff written; start word given |
+| A message or report comes from a step | Status line first; one line in `log.md`; update `now.md` (step table, merge order, numbers); read weekly usage and your own context |
+| The user answers | Write it verbatim in `answers.md`; send it to the step; one line in `log.md` |
+| A step closes | Check it yourself; ask for approval on a card; update `log.md` and `now.md`; look at disk space |
+
+The status line is always complete, with the dot, the step's title and one of the states, translated into the user's language:
+
+`🟡 **CLS · Step <id> «<title>»** → <starting | started | asks <id>.<n> | answer sent | delivered | checked | closed | stopped>`
 
 ## Rules for both roles
 

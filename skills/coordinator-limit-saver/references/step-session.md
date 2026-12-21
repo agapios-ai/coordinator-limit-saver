@@ -47,3 +47,5 @@ The handoff names them, the shared files and which step merges first. Do not tou
 
 ## 9. Running out of usage
 Stop at a clean point: commit on your branch (never a half merge or half deploy), write what remains in `notes.md`, and end your turn. The next session continues from the notes.
+
+End of step-session.md
