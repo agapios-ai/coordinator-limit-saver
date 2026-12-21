@@ -1,6 +1,6 @@
 {
   "name": "coordinator-limit-saver",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.",
   "author": {
     "name": "Agapios Chatziioannidis",
