@@ -14,25 +14,7 @@ State lives in small files (a one-screen snapshot, handoffs, verbatim answers, p
 
 ## How it fits together
 
-```text
-                     you
-                    ▲   │   answers · GO · APPROVED / FIX
-                    │   ▼   (kept verbatim)
-      ┌──────────────────────────────┐      .limit-saver/scratch/
-      │       coordinator chat       │ <──>   coord/now.md   one-screen snapshot
-      │   plans · asks · verifies    │        coord/log.md   history
-      │         never codes          │
-      └──────────────────────────────┘
-           │                    ▲
-           │ handoff.md         │ report + notes.md
-           ▼                    │
-      ┌──────────────────────────────┐
-      │      fresh step session      │      one new session per step
-      │     builds one step only     │
-      │  test output → file, only a  │
-      │     summary enters chat      │
-      └──────────────────────────────┘
-```
+![You talk to one coordinator chat, which writes a handoff for each step. A fresh session builds that step and returns a report and notes. State lives in small files.](docs/how-it-fits.png)
 
 ## What it does for you
 
