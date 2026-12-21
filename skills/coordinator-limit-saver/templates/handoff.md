@@ -16,7 +16,7 @@ Coordinator session: <id, or "the user, by copy and paste" in plain mode>. Start
 - Trap: <what went wrong before in this area; from <earlier step>/notes.md>
 
 ## 3. Questions to the user
-- One at a time, to the coordinator, in the question format, with the personas <names> and the labels.
+- To the coordinator, up to four in one message if they do not depend on each other, in the question format, with the personas <names> and the labels.
 - Stop and ask for: <list from the profile, plus anything specific to this step>.
 
 ## 4. First commit
@@ -30,9 +30,15 @@ Coordinator session: <id, or "the user, by copy and paste" in plain mode>. Start
 ## 6. Safety rules
 - No push, merge, deploy or publish without the user's word, relayed verbatim.
 - <project-specific: production, releases, anything private, quiet hours>
-- One test suite at a time on this machine.
+- One full test suite at a time on this machine.
+- In the scratch folder only small text files: notes, report, summaries. Never node_modules, .next, .venv, copies of the project or test files.
 
-## 7. When you finish
+## 7. Other steps running now
+- <step id «title», session, the files it owns; or "none">
+- Shared files: <file: which part is yours; or "none">
+- Merge order: <this step first | after <step>, then rebase on the new main>
+
+## 8. When you finish
 - Report in the fixed format as your last message, and to <absolute path>/report.md.
 - Notes to <absolute path>/notes.md.
 - If writes to the scratch root are refused, use the fallback folder: <absolute path>.

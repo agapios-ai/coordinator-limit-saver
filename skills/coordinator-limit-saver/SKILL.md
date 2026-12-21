@@ -3,7 +3,7 @@ name: coordinator-limit-saver
 description: Build big projects in small, coordinated Claude Code sessions - one lean coordinator chat that announces steps, asks the user and writes handoff files, and one fresh session per step that builds it. Use when the user wants to run a multi-step build across sessions, plan or announce the next step, write a step handoff, start, relay to or close a step session, check usage or disk before new work, compact the coordinator, or work lean near a usage limit. Also use inside a session that was started from a coordinator-limit-saver handoff file.
 ---
 
-# coordinator-limit-saver
+# Coordinator Limit Saver
 
 Build big projects in small, coordinated Claude Code sessions: one lean coordinator chat, one fresh session per step.
 
@@ -30,11 +30,11 @@ Read the reference for your role in full before acting. Read `references/lean-mo
 ## Rules for both roles
 
 1. **Profile first.** Read the project profile (default `.limit-saver/profile.md`, or the path the project's own instructions name). It holds the language, signal words, labels, example personas, logs, commands, forbidden actions and keep-list. With no profile, set one up (`references/profile.md`) before anything else.
-2. **State lives in the scratch root** (default `.limit-saver/scratch/`, inside the project; suggest that the user keep it out of git). Never in a temporary folder that the system may wipe. If a step session cannot write there, it writes to the fallback notes folder named in its handoff.
+2. **State lives in the scratch root** (default `.limit-saver/scratch/`, inside the project; suggest that the user keep it out of git). Never in a temporary folder that the system may wipe, and never inside `.claude/`, which the app copies into every new worktree. Only small text files go there: handoffs, answers, notes, reports. If a step session cannot write there, it writes to the fallback notes folder named in its handoff.
 3. **The user's words go verbatim** into answers, handoffs and logs, in quotes, with the date. Your paraphrase may follow, marked as yours.
-4. **Make the method visible.** Questions reach the user one at a time as a question card (`templates/question.md`), and every message about a step session opens with the same status line (`templates/status-line.md`).
-5. **Signal words** come from the profile (defaults: `GO` to start a step, `APPROVED` to close it, `FIX` to reopen it). Nothing starts without the start word, unless the user has said in words to go ahead without it; record those words.
-6. **Never push, merge, deploy, publish, delete a branch, or run anything irreversible** without the user's own word for that exact action, relayed verbatim. Approval of one action does not cover the next.
+4. **Make the method visible.** Questions reach the user on a question card, all that wait on the same card, up to four (`templates/question.md`), and every message about a step session opens with the same status line (`templates/status-line.md`).
+5. **Signal words** come from the profile (defaults: `GO` to start a step, `APPROVED` to close it, `FIX` to reopen it). The user may type them or pick them on a question card. Nothing starts without the start word, unless the user has said in words to go ahead without it; record those words.
+6. **Never push, merge, deploy, publish, delete a branch, or run anything irreversible** without the user's own word for that exact action, relayed verbatim. A click on a question card that names that exact action counts as the user's word (`templates/question.md`, section 3). Approval of one action does not cover the next.
 7. **Usage gates** (check the usage readout of the app before any new step and after every relay):
 
    | Reading | Effect |
@@ -48,6 +48,8 @@ Read the reference for your role in full before acting. Read `references/lean-mo
 8. **Command output to files.** Tests, builds, lint and long git output run with output redirected to a file; the chat gets a short summary (counts, first failure). Commands likely to exceed about two minutes run in the background. Never poll in a loop; wait for the completion notice.
 9. **Helpers are expensive.** Keep parallel helpers to a minimum: one or two per step at most, for reading and research, and the cheapest suitable model for review. None in lean mode.
 10. **Verify, don't trust reports.** Before telling the user a step is done, check git, CI or the server yourself.
+11. **Start one at a time, then run many.** Check disk and folder sizes, start one session, and start the next only when the previous one has really begun. Any number may run together as long as they do not get in each other's way and the machine can take it. Prepare the next steps and their questions ahead (`references/starting.md`).
+12. **Never delete, archive or move anything without the user's explicit permission for that exact list** (`references/cleanup.md`).
 
 ## File layout
 
@@ -81,7 +83,9 @@ Elsewhere use **plain mode**: one step at a time; the coordinator writes the han
 
 ## References
 
-- `references/coordinator.md`: the coordinator's twelve duties, the disk report, compacting, effort, large parallel runs, parallel steps.
+- `references/coordinator.md`: the coordinator's twelve duties, CI, compacting, effort, large parallel runs.
+- `references/starting.md`: preparing steps ahead, the check before a start, starting one at a time, a session stuck at "starting", many steps at the same time.
+- `references/cleanup.md`: freeing disk space, only with permission for an exact list.
 - `references/step-session.md`: how a step session starts, asks, numbers decisions, tests, reports and stops.
 - `references/lean-mode.md`: what changes near the weekly limit, for both roles.
 - `references/profile.md`: creating a project profile, with the first questions and a complete example for a fictional project.

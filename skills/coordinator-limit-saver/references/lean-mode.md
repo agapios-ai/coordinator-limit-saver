@@ -18,7 +18,7 @@ The coordinator states lean mode explicitly, with the current percentage and the
 - If the limit runs out: stop at a clean point (commit on the branch; never a half merge or half deploy) and write in `notes.md` what remains.
 
 ## Coordinator
-- No new steps; only finishing the ones that run, and only with the user's word.
+- No new steps, and no research for coming ones; only finishing the ones that run, and only with the user's word.
 - No large parallel runs (already off from 80%).
 - Do not forward messages that need no answer.
 - Keep the status line and the question cards; they cost almost nothing. Under the status line, one or two lines are enough.
